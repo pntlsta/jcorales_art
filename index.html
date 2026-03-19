@@ -3,169 +3,317 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JCorales</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css" />
+  <title>Jae Corales</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body id="top">
+<body>
+  <div class="site" id="site">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <button class="profile-btn" id="profileBtn" aria-label="Open profile menu">
+          <img src="assets/profile.jpg" alt="Profile" />
+          <span class="nav-label">Jae</span>
+        </button>
 
-  <div class="page-transition"></div>
+        <nav class="sidebar-nav">
+          <button class="nav-item active" onclick="location.href='index.html'" aria-label="Home">
+            <span class="icon-wrap">⌂</span>
+            <span class="nav-label">Home</span>
+          </button>
 
-  <!-- hidden floating nav that appears after scroll -->
-  <nav class="floating-nav" id="floatingNav">
-    <a href="#portfolio">PORTFOLIO</a>
-    <a href="#about">ABOUT</a>
-    <a href="#contact">CONTACT</a>
+          <button class="nav-item" onclick="location.href='about.html'" aria-label="About">
+            <span class="icon-wrap">◌</span>
+            <span class="nav-label">About</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='contact.html'" aria-label="Contact">
+            <span class="icon-wrap">✉</span>
+            <span class="nav-label">Contact</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='branding.html'" aria-label="Branding">
+            <span class="icon-wrap">◧</span>
+            <span class="nav-label">Branding</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='motion.html'" aria-label="Motion / Video">
+            <span class="icon-wrap">▶</span>
+            <span class="nav-label">Motion / Video</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='web.html'" aria-label="Web / UX">
+            <span class="icon-wrap">⌘</span>
+            <span class="nav-label">Web / UX</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='photo.html'" aria-label="Photography">
+            <span class="icon-wrap">◉</span>
+            <span class="nav-label">Photography</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='fineart.html'" aria-label="Fine Art">
+            <span class="icon-wrap">✦</span>
+            <span class="nav-label">Fine Art</span>
+          </button>
+
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="linkedin-link"
+            aria-label="LinkedIn"
+          >
+            <span
+              class="icon-wrap"
+              style="background:#f1f1f1;color:#111;font-weight:700;"
+            >in</span>
+            <span class="nav-label">LinkedIn</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <div class="container">
+        <section class="hero">
+          <p class="eyebrow">Creative Portfolio</p>
+          <h1>Jae Corales</h1>
+          <p class="hero-copy">
+            Graphic designer focused on branding, motion, and digital experiences.
+            Creating visual storytelling across platforms.
+          </p>
+
+          <div class="hero-actions">
+            <a href="about.html" class="btn btn-primary">About Me</a>
+            <a href="contact.html" class="btn btn-secondary">Contact</a>
+          </div>
+        </section>
+
+        <!-- <section class="content-section">
+          <div class="section-head">
+            <div>
+              <h2>Featured Work</h2>
+              <p>A selected project that combines strategy, design, and storytelling.</p>
+            </div>
+            <a href="featured.html" class="section-link">See More</a>
+          </div>
+
+          <div class="featured-layout">
+            <div class="featured-media">
+              <img src="https://picsum.photos/1200/700?random=11" alt="Featured work" />
+            </div>
+
+            <div class="featured-copy">
+              <p class="card-tag">Campaign / Featurette</p>
+              <h3>Mix on the Move</h3>
+              <p>
+                Campaign combining motion, branding, and storytelling for broadcast
+                and digital platforms.
+              </p>
+              <a href="featured.html" class="text-link">View Project</a>
+            </div>
+          </div>
+        </section> -->
+
+        <section class="content-section">
+          <div class="section-head">
+            <div>
+              <h2>Branding</h2>
+              <p>Identity systems, graphic design, print, and digital collateral.</p>
+            </div>
+            <a href="branding.html" class="section-link">See More</a>
+          </div>
+
+          <div class="card-grid three">
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=21" alt="Branding work" />
+              <div class="work-card-body">
+                <h3>Identity Refresh</h3>
+                <p>Logo, system, and supporting brand materials.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=22" alt="Branding work" />
+              <div class="work-card-body">
+                <h3>Print Campaign</h3>
+                <p>Posters, social graphics, and promotional design.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=23" alt="Branding work" />
+              <div class="work-card-body">
+                <h3>Visual System</h3>
+                <p>A flexible visual language for digital and print use.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-head">
+            <div>
+              <h2>Motion / Video</h2>
+              <p>Commercials, promos, featurettes, and motion graphics.</p>
+            </div>
+            <a href="motion.html" class="section-link">See More</a>
+          </div>
+
+          <div class="card-grid three">
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=31" alt="Motion work" />
+              <div class="work-card-body">
+                <h3>Promo Package</h3>
+                <p>Broadcast-style editing and graphic-driven storytelling.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=32" alt="Motion work" />
+              <div class="work-card-body">
+                <h3>Commercial Spot</h3>
+                <p>Short-form content built for marketing and engagement.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=33" alt="Motion work" />
+              <div class="work-card-body">
+                <h3>Featurette</h3>
+                <p>Docu-style visuals with strong pacing and structure.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-head">
+            <div>
+              <h2>Web / UX</h2>
+              <p>Website design, interaction, and front-end execution.</p>
+            </div>
+            <a href="web.html" class="section-link">See More</a>
+          </div>
+
+          <div class="card-grid two">
+            <article class="work-card">
+              <img src="https://picsum.photos/1200/700?random=41" alt="Web work" />
+              <div class="work-card-body">
+                <h3>Portfolio System</h3>
+                <p>A modern site structure built for clarity and navigation.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/1200/700?random=42" alt="Web work" />
+              <div class="work-card-body">
+                <h3>Landing Page</h3>
+                <p>Responsive page design with a strong visual hierarchy.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-head">
+            <div>
+              <h2>Photography</h2>
+              <p>Selected photography work supporting storytelling and visual craft.</p>
+            </div>
+            <a href="photo.html" class="section-link">See More</a>
+          </div>
+
+          <div class="card-grid three">
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=51" alt="Photo work" />
+              <div class="work-card-body">
+                <h3>Portrait Series</h3>
+                <p>Simple portrait work focused on lighting and mood.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=52" alt="Photo work" />
+              <div class="work-card-body">
+                <h3>Studio Work</h3>
+                <p>Clean setups with attention to shape, form, and styling.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=53" alt="Photo work" />
+              <div class="work-card-body">
+                <h3>Lifestyle</h3>
+                <p>Natural moments and story-first visual direction.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-head">
+            <div>
+              <h2>Fine Art</h2>
+              <p>Work rooted in process, experimentation, and visual fundamentals.</p>
+            </div>
+            <a href="fineart.html" class="section-link">See More</a>
+          </div>
+
+          <div class="card-grid three">
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=61" alt="Fine art work" />
+              <div class="work-card-body">
+                <h3>Printmaking</h3>
+                <p>Process-based work that informs composition and design thinking.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=62" alt="Fine art work" />
+              <div class="work-card-body">
+                <h3>Drawing</h3>
+                <p>Foundational visual studies and personal exploration.</p>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="https://picsum.photos/900/700?random=63" alt="Fine art work" />
+              <div class="work-card-body">
+                <h3>Ceramics</h3>
+                <p>Material-driven work focused on form and experimentation.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <nav class="mobile-nav">
+    <button class="mobile-nav-item active">
+      <span>⌂</span>
+      <small>Home</small>
+    </button>
+    <button class="mobile-nav-item" onclick="location.href='about.html'">
+      <span>◌</span>
+      <small>About</small>
+    </button>
+    <button class="mobile-nav-item" onclick="location.href='contact.html'">
+      <span>✉</span>
+      <small>Contact</small>
+    </button>
+    <button class="mobile-nav-item" onclick="location.href='branding.html'">
+      <span>◧</span>
+      <small>Brand</small>
+    </button>
+    <button class="mobile-nav-item" onclick="location.href='motion.html'">
+      <span>▶</span>
+      <small>Motion</small>
+    </button>
   </nav>
-
-  <header class="hero">
-    <div class="hero-center-nav">
-      <a href="#portfolio">PORTFOLIO</a>
-      <a href="#about">ABOUT</a>
-      <a href="#contact">CONTACT</a>
-    </div>
-
-    <div class="hero-inner">
-      <h1>JCORALES</h1>
-      <a href="#portfolio" class="hero-arrow" aria-label="Scroll to portfolio">
-        <span></span>
-      </a>
-    </div>
-  </header>
-
-  <main id="portfolio" class="stacked-portfolio">
-
-    <section class="portfolio-card first-card">
-      <div class="card-media media-left">
-        <img src="assets/branding.png" alt="Branding portfolio preview">
-      </div>
-      <div class="card-content card-content-right">
-        <div class="content-inner">
-          <h2>BRANDING</h2>
-          <p>
-            Brand systems, logos, and identity work focused on clarity, storytelling, and strong visual structure across platforms. This includes print collateral, packaging, and digital applications that bring brands to life with consistency and impact.
-          </p>
-          <a href="branding.html" class="reveal-btn">BUTTON</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="portfolio-card">
-      <div class="card-content card-content-left">
-        <div class="content-inner">
-          <h2>SOCIAL MEDIA</h2>
-          <p>
-            Campaign graphics, event promos, branded posts, ad creatives, and
-            digital assets designed for bold communication across platforms.
-          </p>
-          <a href="social-media.html" class="reveal-btn">BUTTON</a>
-        </div>
-      </div>
-      <div class="card-media media-right">
-        <img src="assets/socmed.png" alt="Social media portfolio preview">
-      </div>
-    </section>
-
-    <section class="portfolio-card">
-      <div class="card-media media-left">
-        <img src="images/motion.jpg" alt="Motion graphics portfolio preview">
-      </div>
-      <div class="card-content card-content-right">
-        <div class="content-inner">
-          <h2>MOTION GRAPHICS</h2>
-          <p>
-            Broadcast design, promo packages, animation systems, kinetic type,
-            and moving visuals shaped by rhythm, timing, and impact.
-          </p>
-          <a href="motion-graphics.html" class="reveal-btn">BUTTON</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="portfolio-card">
-      <div class="card-content card-content-left">
-        <div class="content-inner">
-          <h2>&lt;/DEV&gt;</h2>
-          <p>
-            Web design and front-end builds using HTML, CSS, and JavaScript,
-            focused on layout, interaction, and visual identity.
-          </p>
-          <a href="dev.html" class="reveal-btn">BUTTON</a>
-        </div>
-      </div>
-      <div class="card-media media-right">
-        <img src="assets/dev.png" alt="Dev portfolio preview">
-      </div>
-    </section>
-
-    <section class="portfolio-card">
-      <div class="card-media media-left">
-        <img src="assets/printmaking.png" alt="Traditional printmaking portfolio preview">
-      </div>
-      <div class="card-content card-content-right">
-        <div class="content-inner">
-          <h2>PRINT MAKING</h2>
-          <p>
-            Silkscreen and traditional print work exploring process, texture,
-            repetition, and image-making through hands-on methods.
-          </p>
-          <a href="printmaking.html" class="reveal-btn">BUTTON</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="portfolio-card">
-      <div class="card-content card-content-left">
-        <div class="content-inner">
-          <h2>PHOTO GRAPHY</h2>
-          <p>
-            Experimental and studio photography pieces.
-          </p>
-          <a href="photography.html" class="reveal-btn">BUTTON</a>
-        </div>
-      </div>
-      <div class="card-media media-right">
-        <img src="assets/photography.png" alt="Photography portfolio preview">
-      </div>
-    </section>
-
-    <section class="portfolio-card">
-      <div class="card-media media-left">
-        <img src="assets/others.png" alt="Other">
-      </div>
-      <div class="card-content card-content-right">
-        <div class="content-inner">
-          <h2>OTHERS</h2>
-          <p>
-            Mixed media, ceramics, and work outside of traditional graphic design.
-          </p>
-          <a href="others.html" class="reveal-btn">BUTTON</a>
-        </div>
-      </div>
-    </section>
-
-    
-
-  </main>
-
-
-  <footer id="contact" class="site-footer">
-    <div class="footer-links">
-      <a href="#top">BACK TO TOP</a>
-      <a href="#about">ABOUT</a>
-      <a href="mailto:youremail@email.com">CONTACT</a>
-    </div>
-
-    <div class="footer-socials">
-      <a href="#" aria-label="Instagram"></a>
-      <a href="#" aria-label="LinkedIn"></a>
-      <a href="mailto:youremail@email.com" aria-label="Email"></a>
-    </div>
-  </footer>
 
   <script src="script.js"></script>
 </body>
