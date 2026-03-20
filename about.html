@@ -7,6 +7,13 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="global-bg">
+    <div class="gradient-layer" id="gradientLayer"></div>
+    <div class="grid-layer"></div>
+    <div class="noise-layer"></div>
+    <div class="hero-vignette"></div>
+  </div>
+
   <div class="site" id="site">
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-top">
@@ -60,20 +67,20 @@
             <span class="icon-wrap">✦</span>
             <span class="nav-label">Fine Art</span>
           </button>
-        </nav>
-      </div>
 
-      <div class="sidebar-bottom">
-        <a
-          class="linkedin-link"
-          href="https://www.linkedin.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="LinkedIn"
-        >
-          <span class="icon-wrap" style="background:#f1f1f1;color:#111;font-weight:700;">in</span>
-          <span class="nav-label">LinkedIn</span>
-        </a>
+          <a
+            href="https://www.linkedin.com/in/jcorales"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="linkedin-link"
+            aria-label="LinkedIn">
+            <span
+              class="icon-wrap"
+              style="background:#f1f1f1;color:#111;font-weight:700;"
+            >in</span>
+            <span class="nav-label">LinkedIn</span>
+          </a>
+        </nav>
       </div>
     </aside>
 
@@ -84,7 +91,7 @@
             <div class="about-hero reveal">
               <div class="about-hero-copy reveal">
                 <p class="about-eyebrow">About Me</p>
-                <h2>
+                <h2 >
                   Design with strategy.
                   Build with structure.
                   Tell the story clearly.
@@ -176,6 +183,8 @@
                 </div>
               </div>
 
+              
+
               <div class="about-card reveal">
                 <p class="mini-label">Programs</p>
                 <h3>Tools</h3>
@@ -243,6 +252,80 @@
                 </div>
               </div>
 
+              
+
+              <div class="about-card reveal">
+                <div class="section-head">
+                  <div>
+                    <h2>Contact</h2>
+                    <p>Let’s talk about branding, motion, websites, or creative collaboration.</p>
+                  </div>
+                </div>
+
+                <div class="contact-panel">
+                  <a href="mailto:CoralesJae@gmail.com" class="btn btn-primary">Email Me</a>
+                  <a href="#" class="btn btn-secondary" id="downloadPortfolioBtn">Download Resume</a>
+                </div>
+              </div>
+
+              <div class="about-card reveal">
+                <p class="mini-label">Education</p>
+                <h3>Academic background</h3>
+
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <span class="timeline-year">2025</span>
+                    <div>
+                      <h4>Western Illinois University</h4>
+                      <p class="timeline-role">BA in Art, Graphic Design Major / Computer Science Minor</p>
+                      <p class="timeline-desc">
+                        Built a strong foundation in graphic design, motion graphics, printmaking,
+                        programming, web development, and e-commerce. Also held a senior exhibit
+                        featuring two years of work and represented WIU at a printmaking convention
+                        in Puerto Rico.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="timeline-item">
+                    <span class="timeline-year">2023</span>
+                    <div>
+                      <h4>Black Hawk College</h4>
+                      <p class="timeline-role">Associate of Arts, Graphic Design</p>
+                      <p class="timeline-desc">
+                        Continued growing in motion graphics, photography, and studio practice.
+                        Earned multiple recognitions including Art Achievement Awards, a Talent Grant,
+                        Tuition Waiver, and Honorable Mention in the BHC Annual Student Art Exhibition.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="timeline-item">
+                    <span class="timeline-year">2018</span>
+                    <div>
+                      <h4>PHINMA University of Pangasinan</h4>
+                      <p class="timeline-role">BS Information Technology, 90 undergraduate credits</p>
+                      <p class="timeline-desc">
+                        Studied programming, software engineering, animation, and graphic design.
+                        Learned C++, C#, Java, Python, HTML, CSS, and JavaScript, and served in the
+                        Supreme Student Council, which helped shape leadership skills.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="about-card reveal">
+                <p class="mini-label">Foundation</p>
+                <h3>Beyond digital work</h3>
+                <p>
+                  My design thinking is also shaped by printmaking, drawing, ceramics,
+                  photography, and exhibition experience. That fine art background continues
+                  to influence how I think about composition, process, experimentation,
+                  pacing, and material.
+                </p>
+              </div>
+
               <div class="about-card reveal">
                 <p class="mini-label">Experience</p>
                 <h3>Work</h3>
@@ -289,53 +372,6 @@
                         following the university’s brand style, and worked closely with the
                         marketing department to help promote campus activities and strengthen
                         the school’s identity.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="about-card reveal">
-                <p class="mini-label">Education</p>
-                <h3>Academic background</h3>
-
-                <div class="timeline">
-                  <div class="timeline-item">
-                    <span class="timeline-year">2025</span>
-                    <div>
-                      <h4>Western Illinois University</h4>
-                      <p class="timeline-role">BA in Art, Graphic Design Major / Computer Science Minor</p>
-                      <p class="timeline-desc">
-                        Built a strong foundation in graphic design, motion graphics, printmaking,
-                        programming, web development, and e-commerce. Also held a senior exhibit
-                        featuring two years of work and represented WIU at a printmaking convention
-                        in Puerto Rico.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <span class="timeline-year">2023</span>
-                    <div>
-                      <h4>Black Hawk College</h4>
-                      <p class="timeline-role">Associate of Arts, Graphic Design</p>
-                      <p class="timeline-desc">
-                        Continued growing in motion graphics, photography, and studio practice.
-                        Earned multiple recognitions including Art Achievement Awards, a Talent Grant,
-                        Tuition Waiver, and Honorable Mention in the BHC Annual Student Art Exhibition.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <span class="timeline-year">2018</span>
-                    <div>
-                      <h4>PHINMA University of Pangasinan</h4>
-                      <p class="timeline-role">BS Information Technology, 90 undergraduate credits</p>
-                      <p class="timeline-desc">
-                        Studied programming, software engineering, animation, and graphic design.
-                        Learned C++, C#, Java, Python, HTML, CSS, and JavaScript, and served in the
-                        Supreme Student Council, which helped shape leadership skills.
                       </p>
                     </div>
                   </div>
@@ -571,37 +607,17 @@
                 </div>
               </div>
 
-              <div class="about-card reveal">
-                <p class="mini-label">Foundation</p>
-                <h3>Beyond digital work</h3>
-                <p>
-                  My design thinking is also shaped by printmaking, drawing, ceramics,
-                  photography, and exhibition experience. That fine art background continues
-                  to influence how I think about composition, process, experimentation,
-                  pacing, and material.
-                </p>
-              </div>
+              
+
+              
+
+              
             </div>
           </div>
         </section>
 
         <section class="content-section contact-block" id="contact">
-          <div class="section-head">
-            <div>
-              <h2>Contact</h2>
-              <p>Let’s talk about branding, motion, websites, or creative collaboration.</p>
-            </div>
-          </div>
-
-          <div class="contact-panel">
-            <a href="mailto:CoralesJae@gmail.com" class="btn btn-primary">Email Me</a>
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >LinkedIn</a>
-          </div>
+          
         </section>
       </div>
     </main>
@@ -631,5 +647,30 @@
   </nav>
 
   <script src="script.js"></script>
+
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const downloadBtn = document.getElementById("downloadPortfolioBtn");
+
+    if (!downloadBtn) return;
+
+    downloadBtn.addEventListener("click", function (e) {
+      e.preventDefault();
+
+      const password = prompt("Enter password to download my resume:");
+
+      if (password === "JCorales2026") {
+        const link = document.createElement("a");
+        link.href = "assets/resume.pdf"; // change to your real file path
+        link.download = "resume.pdf";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      } else if (password !== null) {
+        alert("Incorrect password.");
+      }
+    });
+  });
+</script>
 </body>
 </html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Jae Corales</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    
+  </style>
+</head>
+<body>
+  <div class="global-bg">
+    <div class="gradient-layer" id="gradientLayer"></div>
+    <div class="grid-layer"></div>
+    <div class="noise-layer"></div>
+    <div class="hero-vignette"></div>
+  </div>
+
+  <div class="site" id="site">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <button class="profile-btn" id="profileBtn" aria-label="Open profile menu">
+          <img src="assets/profile.jpg" alt="Profile" />
+          <span class="nav-label">Jae</span>
+        </button>
+
+        <nav class="sidebar-nav">
+          <button class="nav-item" onclick="location.href='index.html'" aria-label="Home">
+            <span class="icon-wrap">⌂</span>
+            <span class="nav-label">Home</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='about.html'" aria-label="About">
+            <span class="icon-wrap">◌</span>
+            <span class="nav-label">About</span>
+          </button>
+
+          <button class="nav-item active" onclick="location.href='contact.html'" aria-label="Contact">
+            <span class="icon-wrap">✉</span>
+            <span class="nav-label">Contact</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='branding.html'" aria-label="Branding">
+            <span class="icon-wrap">◧</span>
+            <span class="nav-label">Branding</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='motion.html'" aria-label="Motion / Video">
+            <span class="icon-wrap">▶</span>
+            <span class="nav-label">Motion / Video</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='web.html'" aria-label="Web / UX">
+            <span class="icon-wrap">⌘</span>
+            <span class="nav-label">Web / UX</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='photo.html'" aria-label="Photography">
+            <span class="icon-wrap">◉</span>
+            <span class="nav-label">Photography</span>
+          </button>
+
+          <button class="nav-item" onclick="location.href='fineart.html'" aria-label="Fine Art">
+            <span class="icon-wrap">✦</span>
+            <span class="nav-label">Fine Art</span>
+          </button>
+
+          <a
+            href="https://www.linkedin.com/in/jcorales"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="linkedin-link"
+            aria-label="LinkedIn">
+            <span class="icon-wrap" style="background:#f1f1f1;color:#111;font-weight:700;">in</span>
+            <span class="nav-label">LinkedIn</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="container contact-page-shell">
+        <section class="contact-hero-power">
+          <div class="contact-hero-inner">
+            <div class="contact-hero-copy">
+              <p class="hero-kicker">Contact</p>
+              <h1 class="contact-hero-title">
+                Build something
+                <span class="accent-line">clear, bold,</span>
+                and worth remembering.
+              </h1>
+              <p class="contact-hero-text">
+                Branding, web design, motion, video, photography, and creative direction.
+                If you have a project in mind, or even just a rough idea, send me a message
+                and let’s shape it into something strong.
+              </p>
+
+              <div class="contact-hero-actions">
+                <a href="#contact-form" class="btn btn-primary">Start a Project</a>
+                <a href="mailto:CoralesJae@gmail.com" class="btn btn-secondary">Email Me</a>
+              </div>
+            </div>
+
+            <div class="contact-meta-panel">
+              <div class="meta-item">
+                <span class="meta-label">Focus</span>
+                <strong>Branding, digital design, and visual storytelling</strong>
+              </div>
+
+              <div class="meta-item">
+                <span class="meta-label">Available for</span>
+                <strong>Freelance work, collaborations, and select creative projects</strong>
+              </div>
+
+              <div class="meta-item">
+                <span class="meta-label">Best for</span>
+                <strong>Clients who want clean work with strong visual direction</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact-content-wrap">
+          <div class="contact-section-card" id="contact-form">
+            <p class="hero-kicker">Let's connect!</p>
+            <h2>Send a message</h2>
+
+            <form
+                name="contact"
+                method="POST"
+                data-netlify="true"
+                netlify-honeypot="bot-field"
+                action="/thank-you.html"
+                class="contact-form"
+                >
+                <input type="hidden" name="form-name" value="contact" />
+
+                <p class="hidden-field" aria-hidden="true">
+                    <label>
+                    Do not fill this out if you are human:
+                    <input name="bot-field" />
+                    </label>
+                </p>
+
+                <div class="form-grid two">
+                    <label class="form-field">
+                    <span>Name</span>
+                    <input type="text" name="name" placeholder="Your name" required />
+                    </label>
+
+                    <label class="form-field">
+                    <span>Email</span>
+                    <input type="email" name="email" placeholder="you@email.com" required />
+                    </label>
+                </div>
+
+                <label class="form-field">
+                    <span>Company / Organization</span>
+                    <input type="text" name="company" placeholder="Optional" />
+                </label>
+
+                <label class="form-field">
+                    <span>Message</span>
+                    <textarea
+                    name="message"
+                    rows="6"
+                    placeholder="Tell me about your project."
+                    required
+                    ></textarea>
+                </label>
+
+                <div class="contact-actions">
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <a href="mailto:CoralesJae@gmail.com" class="btn btn-secondary">Email Instead</a>
+                </div>
+                </form>
+          </div>
+
+          <div class="side-stack">
+            <div class="contact-section-card">
+              <p class="hero-kicker">Services</p>
+              <h3>What I can help with</h3>
+
+              <div class="service-list">
+                <div class="service-pill">Brand identity and visual systems</div>
+                <div class="service-pill">Portfolio and business websites</div>
+                <div class="service-pill">Promos, motion graphics, and editing</div>
+                <div class="service-pill">Social and marketing design</div>
+                <div class="service-pill">Photography and creative campaigns</div>
+              </div>
+            </div>
+
+            <div class="contact-section-card">
+              <p class="hero-kicker">Quick Links</p>
+              <h3>Other ways to reach me</h3>
+
+              <div class="quick-links">
+                <a href="mailto:CoralesJae@gmail.com">
+                  <span>Email</span>
+                  <span>↗</span>
+                </a>
+
+                <a href="about.html">
+                  <span>About Me</span>
+                  <span>↗</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/jcorales" target="_blank" rel="noopener noreferrer">
+                  <span>LinkedIn</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <nav class="mobile-nav">
+    <button class="mobile-nav-item" onclick="location.href='index.html'">
+      <span>⌂</span>
+      <small>Home</small>
+    </button>
+    <button class="mobile-nav-item" onclick="location.href='about.html'">
+      <span>◌</span>
+      <small>About</small>
+    </button>
+    <button class="mobile-nav-item active" onclick="location.href='contact.html'">
+      <span>✉</span>
+      <small>Contact</small>
+    </button>
+    <button class="mobile-nav-item" onclick="location.href='branding.html'">
+      <span>◧</span>
+      <small>Brand</small>
+    </button>
+    <button class="mobile-nav-item" onclick="location.href='motion.html'">
+      <span>▶</span>
+      <small>Motion</small>
+    </button>
+  </nav>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    $(function () {
+      const $layer = $("#gradientLayer");
+      let t = 0;
+
+      function animateGradient() {
+        t += 0.0035;
+
+        const x = Math.sin(t) * 55;
+        const y = Math.cos(t * 0.85) * 45;
+        const rotate = Math.sin(t * 0.45) * 8;
+        const scale = 1.05 + Math.sin(t * 0.7) * 0.035;
+
+        $layer.css(
+          "transform",
+          "translate(" + x + "px, " + y + "px) rotate(" + rotate + "deg) scale(" + scale + ")"
+        );
+
+        requestAnimationFrame(animateGradient);
+      }
+
+      animateGradient();
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
